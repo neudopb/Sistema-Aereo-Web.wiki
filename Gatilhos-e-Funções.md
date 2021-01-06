@@ -14,7 +14,7 @@ Criamos duas tabelas auxiliares com o intuito de armazenar informações de inse
 
 * Exemplo
 
-https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/tabela_assento_auditoria.PNG
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/tabela_assento_auditoria.PNG)
 
 * Tabela passagem auditoria
 
