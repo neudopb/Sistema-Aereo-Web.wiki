@@ -2,16 +2,16 @@
 
 **URL da API:** <https://mncompany.herokuapp.com>
 
-**# API Situação Pagamento**
+##  API Situação Pagamento
 
-**## Cadastrar**
+###  Cadastrar
 * Função: Cadastrar uma situação de pagamento
 * Caminho: /api/sitpag/save
 * Método: POST
 * Requisição: HTTP
 * Retorno: JSON
 
-**## Editar**
+### Editar
 * Função: Editar uma situação de pagamento
 * Caminho: /api/sitpag/update
 * Método: PUT
@@ -19,7 +19,7 @@
 * * Retorno: JSON
 
 
-**## Excluir**
+### Excluir
 * Função: Excluir uma situação pagamento
 * Caminho: /api/sitpag/delete/{id}
 * Método: DELETE
@@ -27,7 +27,7 @@
 * Retorno: JSON
 
 
-**## Listar todas**
+### Listar todas
 * Função: Listar todas as situações de pagamento
 * Caminho: /api/sitpag/findall
 * Método: GET
@@ -35,7 +35,7 @@
 * Retorno: JSON
 
 
-**## Listar por id**
+### Listar por id
 * Função: Listar uma situação de pagamento por id
 * Caminho:/api/sitpag/findid/{id}
 * Método: GET
@@ -43,7 +43,7 @@
 * Retorno: JSON
 
 
-**# API Assento**
+## API Assento
 **## Cadastrar**
 * Função: Cadastrar um assento
 * Caminho: /api/assento/save
