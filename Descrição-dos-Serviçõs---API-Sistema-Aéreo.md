@@ -44,7 +44,7 @@
 
 
 ## API Assento
-**## Cadastrar**
+### Cadastrar
 * Função: Cadastrar um assento
 * Caminho: /api/assento/save
 * Método: POST
@@ -52,7 +52,7 @@
 * Retorno: JSON
 	
 
-**## Editar**
+### Editar
 * Função: Editar um assento 
 * Caminho: /api/assento/update
 * Método: PUT
@@ -60,7 +60,7 @@
 * Retorno: JSON
 	
 
-**## Excluir**
+### Excluir
 * Função: Excluir um assento
 * Caminho: /api/assento/delete/{id}
 * Método: DELETE
@@ -68,7 +68,7 @@
 * Retorno: JSON
 	
 
-**## Listar todos**
+### Listar todos
 * Função: Listar todos os assentos 
 * Caminho: /api/assento/findall
 * Método: GET
@@ -76,7 +76,7 @@
 * Retorno: JSON
 
 
-**## Listar por id**
+### Listar por id
 * Função: Listar um assento pelo seu id
 * Caminho: /api/assento/findid/{id}
 * Método: GET
@@ -84,7 +84,7 @@
 * Retorno: JSON
 	
 
-**## Listar por id do voo**
+### Listar por id do voo
 * Função: Listar um assento pelo id do voo
 * Caminho: /api/assento/findassento/{idVoo}
 * Método: GET
@@ -92,7 +92,7 @@
 * Retorno: JSON
 
 
-**## Listar assentos disponíveis**
+### Listar assentos disponíveis
 * Função: Listar todos os assentos que estão disponíveis
 * Caminho: /api/assento/findassentodisp/{idVoo}
 * Método: GET
@@ -100,7 +100,7 @@
 * Retorno: JSON
 
 
-**## Listar assentos disponíveis por classe**
+### Listar assentos disponíveis por classe
 * Função: Listar todos os assentos disponíveis de determinada classe
 * Caminho: /api/assento/findassentodispclasse/{idVoo}/{classe}
 * Método: GET
@@ -109,8 +109,8 @@
 	
 
 
-**# API Voo**
-**## Cadastrar**
+## API Voo
+### Cadastrar
 * Função: Cadastrar um voo
 * Caminho: /api/voo/save
 * Método: POST
@@ -118,7 +118,7 @@
 * Retorno: JSON
 
 
-**## Editar**
+### Editar
 * Função: Editar um voo
 * Caminho: /api/voo/update
 * Método: PUT
@@ -126,7 +126,7 @@
 * Retorno: JSON
 	
 
-**## Excluir**
+### Excluir
 * Função: Excluir um voo
 * Caminho: /api/voo/delete/{id}
 * Método: DELETE
@@ -134,7 +134,7 @@
 * Retorno: JSON
 
 
-**## Listar todos**
+### Listar todos
 * Função: Listar todos os voos 
 * Caminho: /api/voo/findall
 * Método: GET
@@ -142,7 +142,7 @@
 * Retorno: JSON
 
 
-**## Listar por id**
+### Listar por id
 * Função: Listar um voo passando seu id
 * Caminho: /api/voo/findid/{id}
 * Método: GET
@@ -150,7 +150,7 @@
 * Retorno: JSON
 
 
-**## Listar por origem, destino e data**
+### Listar por origem, destino e data
 * Função: Listar um voo passando a origem, destino e data de ida
 * Caminho: /api/voo/findvoo/{origem}/{destino}/{data}
 * Método: GET
@@ -159,9 +159,9 @@
 
 
 
-**# API Passagem**
+## API Passagem
 
-**## Cadastrar**
+### Cadastrar
 * Função: Cadastrar uma passagem
 * Caminho: /api/passagem/save
 * Método: POST
@@ -169,7 +169,7 @@
 * Retorno: JSON
 
 
-**## Editar**
+### Editar
 * Função: Editar uma passagem
 * Caminho: /api/passagem/update
 * Método: PUT
@@ -177,7 +177,7 @@
 * Retorno: JSON
 
 
-**## Excluir**
+### Excluir
 * Função: Excluir uma passagem
 * Caminho: /api/passagem/delete/{id}
 * Método: DELETE
@@ -185,7 +185,7 @@
 * Retorno: JSON
 
 
-**## Listar todas**
+### Listar todas
 * Função: Listar todas as passagens 
 * Caminho: /api/passagem/findall
 * Método: GET
@@ -193,7 +193,7 @@
 * Retorno: JSON
 
 
-**## Listar por id**
+### Listar por id
 * Função: Listar uma passagem passando seu id
 * Caminho: /api/passagem/findid/{id}
 * Método: GET
@@ -201,7 +201,7 @@
 * Retorno: JSON
 
 
-**## Listar por usuário**
+### Listar por usuário
 * Função: Listar todas as passagens de determinado usuário
 * Caminho: /api/passagem/finduser/{emailUsuario}
 * Método: GET
@@ -210,7 +210,7 @@
 
 
 
-**# Retornos Possíveis:**
+## Retornos Possíveis:
 
 * Json com as informações da solicitação (Status HTTP: 200).
 * Json vazio (Status HTTP: 200).
