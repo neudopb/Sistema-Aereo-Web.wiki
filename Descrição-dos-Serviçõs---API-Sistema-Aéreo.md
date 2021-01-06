@@ -1,4 +1,4 @@
-# **Descrição dos serviços - Sistema Aéreo**
+#**Descrição dos serviços - Sistema Aéreo**
 
 **[API Sistema Aéreo](https://mncompany.herokuapp.com)**
 
@@ -12,10 +12,10 @@
 * Retorno: JSON
 
 **## Editar**
-* * Função: Editar uma situação de pagamento
-* * Caminho: /api/sitpag/update
-* * Método: PUT
-* * Requisição: HTTP
+* Função: Editar uma situação de pagamento
+* Caminho: /api/sitpag/update
+* Método: PUT
+* Requisição: HTTP
 * * Retorno: JSON
 
 
