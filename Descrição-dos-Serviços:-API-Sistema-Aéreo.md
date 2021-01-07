@@ -18,8 +18,9 @@
 * Caminho: /api/sitpag/update
 * Método: PUT
 * Requisição: HTTP
-* * Retorno: JSON
+* Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag__update.PNG)
 
 ### Excluir
 * Função: Excluir uma situação pagamento
@@ -28,6 +29,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag_delete.PNG)
 
 ### Listar todas
 * Função: Listar todas as situações de pagamento
@@ -36,6 +38,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag_findall.PNG)
 
 ### Listar por id
 * Função: Listar uma situação de pagamento por id
@@ -44,6 +47,7 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag_findid.PNG)
 
 ## API Assento
 ### Cadastrar
