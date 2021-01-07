@@ -13,6 +13,10 @@ Para utilizar o sistema, certifique-se de ter instalado as seguintes aplicaçõe
 * **GitHub:** 2.23.0
   * [Download GitHub](https://git-scm.com/downloads)
 
+## API
+
+Este sistema utiliza a API cuja a descrição está em [API Sistema Aereo](https://github.com/neudopb/Sistema-Aereo-Web/wiki/Descri%C3%A7%C3%A3o-dos-Servi%C3%A7os:-API-Sistema-A%C3%A9reo).
+
 ## Baixando o Projeto
 
 Primeiramente é necessário pegar a chave SSH do repositório no GitHub, para poder clonar o projeto, este link está localizado no botão 'Code'.
