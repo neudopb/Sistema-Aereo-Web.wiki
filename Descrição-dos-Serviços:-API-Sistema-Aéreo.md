@@ -1,11 +1,10 @@
+**URL da API:** <https://mncompany.herokuapp.com>
+##
+
 ## Retornos Possíveis:
 
 * Json com as informações da solicitação (Status HTTP: 200).
 * Json vazio (Status HTTP: 200).
-
-##
-**URL da API:** <https://mncompany.herokuapp.com>
-##
 
 ##  API Situação Pagamento
 
