@@ -11,6 +11,8 @@
 * Requisição: HTTP
 * Retorno: JSON
 
+![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/sitpag_save.PNG)
+
 ### Editar
 * Função: Editar uma situação de pagamento
 * Caminho: /api/sitpag/update
