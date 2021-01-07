@@ -3,7 +3,7 @@
 **URL da API:** <https://mncompany.herokuapp.com>
 
 ##  API Situação Pagamento
-
+> teste
 ###  Cadastrar
 * Função: Cadastrar uma situação de pagamento
 * Caminho: /api/sitpag/save
