@@ -1,4 +1,7 @@
+## Retornos Possíveis:
 
+* Json com as informações da solicitação (Status HTTP: 200).
+* Json vazio (Status HTTP: 200).
 
 **URL da API:** <https://mncompany.herokuapp.com>
 
@@ -232,12 +235,3 @@
 * Retorno: JSON
 
 ![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/passagem_finduser.PNG)
-
-## Retornos Possíveis:
-
-* Json com as informações da solicitação (Status HTTP: 200).
-* Json vazio (Status HTTP: 200).
-
-
-
-
