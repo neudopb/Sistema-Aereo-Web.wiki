@@ -12,6 +12,8 @@ Para utilizar o sistema, certifique-se de ter instalado as seguintes aplicaçõe
   * [Download PgAdmin](https://www.pgadmin.org/download/pgadmin-4-windows/)
 * **GitHub:** 2.23.0
   * [Download GitHub](https://git-scm.com/downloads)
+* **Postman:** 7.36.1
+  * [Download Postman](https://www.postman.com/downloads/) 
 
 ## API
 
