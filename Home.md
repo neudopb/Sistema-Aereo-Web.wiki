@@ -2,6 +2,11 @@
 
 O sistema visa facilitar a compra de passagens aéreas. Nele, o cliente poderá pesquisar de forma rápida e prática voos disponíveis para as datas e locais especificados por ele e a compra da passagem ocorrerá totalmente online.
 
+### Autores
+
+* [Maria Girlene Lucas da Silva](https://github.com/mgirlene)
+* [Francisco Francineudo Paulino Bezerra](https://github.com/neudopb)
+
 ### Links
 
 * [Repositório Sistema Aéreo - API](https://github.com/mgirlene/Sistema_Aereo)
